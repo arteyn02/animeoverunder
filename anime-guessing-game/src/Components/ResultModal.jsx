@@ -5,7 +5,7 @@ const ResultModal = ({ result }) => {
 
   return (
     <div className={`result-modal ${result}`}>
-      <h2>{result === 'correct' ? 'Correct!' : 'Wrong!'}</h2>
+      {result === 'correct' ? 'Correct! +1' : 'Wrong!'}
     </div>
   );
 };

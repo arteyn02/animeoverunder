@@ -1,9 +1,10 @@
 import React from 'react';
 
-const ScoreDisplay = ({ score }) => {
+const ScoreDisplay = ({ score, best }) => {
   return (
     <div className="score-display">
-      <h2>Score: {score}</h2>
+      <span>Score: <strong>{score}</strong></span>
+      <span>Best: <strong>{best}</strong></span>
     </div>
   );
 };
